@@ -73,10 +73,10 @@ export function WealthUPage() {
     <div className="relative overflow-hidden">
       <SEO
         title="Wealth U™ | Financial Education, Wealth Building & Investment Strategy"
-        description="Master your financial future. Wealth U provides comprehensive financial education on wealth building, tax strategy, retirement planning, and investment strategies. Free signup."
+        description="Master your financial future. Wealth U™ provides comprehensive financial education on wealth building, tax strategy, retirement planning, and investment strategies. Free signup."
         keywords={["financial education platform", "wealth building education", "personal finance courses", "financial literacy program", "investment education online", "wealth management education", "tax strategy education", "IUL education", "indexed universal life education", "financial freedom education"]}
         canonicalUrl="https://garnerfinancialpartners.com/wealth-u"
-        structuredData={courseSchema("Wealth U", "Comprehensive financial education on wealth building, tax strategy, and investment strategies.", "https://garnerfinancialpartners.com/wealth-u")}
+        structuredData={courseSchema("Wealth U™", "Comprehensive financial education on wealth building, tax strategy, and investment strategies.", "https://garnerfinancialpartners.com/wealth-u")}
       />
       {/* ═══ HERO ═══ */}
       <section className="relative min-h-[90vh] flex items-center pt-24 pb-16">
@@ -282,9 +282,9 @@ export function WealthUPage() {
 
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
-              { name: "Sarah M.", location: "Teacher, OH", text: "I went from a 540 credit score to 760 in 8 months using the credit repair tools. For the first time in my life, I qualified for a mortgage. Wealth U changed everything for my family.", stars: 5 },
+              { name: "Sarah M.", location: "Teacher, OH", text: "I went from a 540 credit score to 760 in 8 months using the credit repair tools. For the first time in my life, I qualified for a mortgage. Wealth U™ changed everything for my family.", stars: 5 },
               { name: "Anthony R.", location: "Sales Manager, CA", text: "I was making good money but had nothing to show for it. The budgeting and investing lessons gave me a system. In one year I saved more than I had in the previous five combined.", stars: 5 },
-              { name: "Lisa & Marcus D.", location: "Young Family, NC", text: "We had no will, no trust, no life insurance plan. Wealth U walked us through everything. Now our kids are protected and we're actually building wealth instead of just surviving.", stars: 5 },
+              { name: "Lisa & Marcus D.", location: "Young Family, NC", text: "We had no will, no trust, no life insurance plan. Wealth U™ walked us through everything. Now our kids are protected and we're actually building wealth instead of just surviving.", stars: 5 },
             ].map(({ name, location, text, stars }, i) => (
               <ScrollReveal key={name} delay={i * 100}>
                 <div className="glass-card rounded-2xl p-8">

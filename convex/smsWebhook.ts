@@ -16,12 +16,12 @@ PORTALS:
 - Family Fortress (FFP): https://ffp.garnerfinancialpartners.com
 - Business Fortress (BFP): https://bfp.garnerfinancialpartners.com
 - Military Fortress (MFP): https://mfp.garnerfinancialpartners.com
-- Wealth U: https://wealth.garnerfinancialpartners.com
-- Athlete U: https://athlete.garnerfinancialpartners.com
-- Christian U: https://christian.garnerfinancialpartners.com
-- Social Media U: https://social.garnerfinancialpartners.com
-- Veterans U: https://veterans.garnerfinancialpartners.com
-- Business U: https://business.garnerfinancialpartners.com
+- Wealth U™: https://wealth.garnerfinancialpartners.com
+- Athlete U™: https://athlete.garnerfinancialpartners.com
+- Christian U™: https://christian.garnerfinancialpartners.com
+- Social Media U™: https://social.garnerfinancialpartners.com
+- Veterans U™: https://veterans.garnerfinancialpartners.com
+- Business U™: https://business.garnerfinancialpartners.com
 - Agent/Producer Portal: https://agent.garnerfinancialpartners.com
 
 WEBSITE: https://garnerfinancialpartners.com

@@ -48,7 +48,7 @@ const faqs = [
   },
   {
     q: "Do I need to be a pro athlete?",
-    a: "No! Athlete U is for athletes at every level - college, amateur, semi-pro, and professional. The earlier you start building your financial foundation, the better.",
+    a: "No! Athlete U™ is for athletes at every level - college, amateur, semi-pro, and professional. The earlier you start building your financial foundation, the better.",
   },
   {
     q: "What if I want to upgrade later?",
@@ -70,11 +70,11 @@ export function AthleteUPage() {
   return (
     <div className="relative overflow-hidden">
       <SEO
-        title="Athlete U\u2122 | NIL Deals, Brand Partnerships & Financial Education for Athletes"
-        description="Protect your career and build your legacy. Athlete U provides NIL deal guidance, brand partnership strategies, contract education, and financial planning for college and pro athletes. Free signup."
+        title="Athlete U™ | NIL Deals, Brand Partnerships & Financial Education for Athletes"
+        description="Protect your career and build your legacy. Athlete U™ provides NIL deal guidance, brand partnership strategies, contract education, and financial planning for college and pro athletes. Free signup."
         keywords={["NIL deals for athletes", "NIL deal marketplace", "college athlete NIL opportunities", "athlete brand deals", "NIL financial education", "athlete financial planning", "athlete wealth building", "name image likeness deals", "college athlete money management", "sports brand partnerships"]}
         canonicalUrl="https://garnerfinancialpartners.com/athlete-u"
-        structuredData={courseSchema("Athlete U", "NIL deals, brand partnerships, and financial education designed specifically for college and professional athletes.", "https://garnerfinancialpartners.com/athlete-u")}
+        structuredData={courseSchema("Athlete U™", "NIL deals, brand partnerships, and financial education designed specifically for college and professional athletes.", "https://garnerfinancialpartners.com/athlete-u")}
       />
       {/* ═══ HERO ═══ */}
       <section className="relative min-h-[90vh] flex items-center pt-24 pb-16">
@@ -280,7 +280,7 @@ export function AthleteUPage() {
 
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
-              { name: "Marcus J.", location: "D1 Football", text: "I landed my first NIL deal within 2 weeks of joining Athlete U. The marketplace made it so easy to connect with brands.", stars: 5 },
+              { name: "Marcus J.", location: "D1 Football", text: "I landed my first NIL deal within 2 weeks of joining Athlete U™. The marketplace made it so easy to connect with brands.", stars: 5 },
               { name: "Aliyah W.", location: "Track & Field", text: "I had no idea about trusts or asset protection before this. Now my NIL earnings are protected and I have a real financial plan.", stars: 5 },
               { name: "Devon R.", location: "Basketball", text: "The T.A.I.R. courses are fire. I finally understand contracts, taxes, and how to actually keep the money I'm making.", stars: 5 },
             ].map(({ name, location, text, stars }, i) => (

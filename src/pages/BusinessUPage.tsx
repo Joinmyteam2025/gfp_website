@@ -74,11 +74,11 @@ export function BusinessUPage() {
   return (
     <div className="relative overflow-hidden">
       <SEO
-        title="Business U\u2122 | Business Strategy, Asset Protection & Financial Education"
-        description="Build. Scale. Protect. Business U helps entrepreneurs master business strategy, asset protection, tax optimization, and wealth building through expert financial education. Free signup."
+        title="Business U™ | Business Strategy, Asset Protection & Financial Education"
+        description="Build. Scale. Protect. Business U™ helps entrepreneurs master business strategy, asset protection, tax optimization, and wealth building through expert financial education. Free signup."
         keywords={["business financial education", "entrepreneur financial planning", "small business asset protection", "business tax strategy", "entrepreneur wealth building", "business owner financial literacy", "business scaling strategies", "business succession planning", "asset protection for business owners", "small business growth strategies"]}
         canonicalUrl="https://garnerfinancialpartners.com/business-u"
-        structuredData={courseSchema("Business U", "Business strategy, asset protection, and financial education for entrepreneurs and business owners.", "https://garnerfinancialpartners.com/business-u")}
+        structuredData={courseSchema("Business U™", "Business strategy, asset protection, and financial education for entrepreneurs and business owners.", "https://garnerfinancialpartners.com/business-u")}
       />
       {/* ═══ HERO ═══ */}
       <section className="relative min-h-[90vh] flex items-center pt-24 pb-16">
@@ -284,9 +284,9 @@ export function BusinessUPage() {
 
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
-              { name: "James K.", location: "Restaurant Owner, TX", text: "I was running my restaurant as a sole prop for 6 years. Business U showed me I was overpaying $18,000/year in taxes. Restructured to an S-Corp and the savings were immediate.", stars: 5 },
+              { name: "James K.", location: "Restaurant Owner, TX", text: "I was running my restaurant as a sole prop for 6 years. Business U™ showed me I was overpaying $18,000/year in taxes. Restructured to an S-Corp and the savings were immediate.", stars: 5 },
               { name: "Maria S.", location: "Agency Owner, FL", text: "The exit planning module opened my eyes. I had no succession plan, no asset protection — nothing. Now my business and personal wealth are properly structured and protected.", stars: 5 },
-              { name: "David P.", location: "Contractor, AZ", text: "I always thought estate planning was for rich people. Business U showed me how a living trust protects my contracting business from probate and lawsuits. Game changer.", stars: 5 },
+              { name: "David P.", location: "Contractor, AZ", text: "I always thought estate planning was for rich people. Business U™ showed me how a living trust protects my contracting business from probate and lawsuits. Game changer.", stars: 5 },
             ].map(({ name, location, text, stars }, i) => (
               <ScrollReveal key={name} delay={i * 100}>
                 <div className="glass-card rounded-2xl p-8">

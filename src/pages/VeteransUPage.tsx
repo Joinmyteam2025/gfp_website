@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "Do I have to be a veteran?",
-    a: "While Veterans U is designed for the military community, anyone who wants to learn about VA benefits, military financial planning, or wants access to our education and tools is welcome to join.",
+    a: "While Veterans U™ is designed for the military community, anyone who wants to learn about VA benefits, military financial planning, or wants access to our education and tools is welcome to join.",
   },
   {
     q: "What VA benefits does this cover?",
@@ -48,7 +48,7 @@ const faqs = [
   },
   {
     q: "Is this affiliated with the VA?",
-    a: "No. Veterans U is an independent education platform by Garner Financial Partners. We are not affiliated with the Department of Veterans Affairs. We provide education about VA benefits and financial planning.",
+    a: "No. Veterans U™ is an independent education platform by Garner Financial Partners. We are not affiliated with the Department of Veterans Affairs. We provide education about VA benefits and financial planning.",
   },
   {
     q: "What if I want to upgrade later?",
@@ -70,11 +70,11 @@ export function VeteransUPage() {
   return (
     <div className="relative overflow-hidden">
       <SEO
-        title="Veterans U\u2122 | Financial Education & Wealth Building for Military Veterans"
-        description="Served your country. Now secure your family. Veterans U provides financial education, VA benefits guidance, and wealth building strategies for military veterans and their families. Free signup."
+        title="Veterans U™ | Financial Education & Wealth Building for Military Veterans"
+        description="Served your country. Now secure your family. Veterans U™ provides financial education, VA benefits guidance, and wealth building strategies for military veterans and their families. Free signup."
         keywords={["veteran financial education", "military financial planning", "veteran wealth building", "VA benefits education", "military retirement planning", "veteran financial literacy", "military transition financial planning", "military spouse financial education", "VA home loan education", "military family financial planning"]}
         canonicalUrl="https://garnerfinancialpartners.com/veterans-u"
-        structuredData={courseSchema("Veterans U", "Financial education and wealth building strategies designed for military veterans and families.", "https://garnerfinancialpartners.com/veterans-u")}
+        structuredData={courseSchema("Veterans U™", "Financial education and wealth building strategies designed for military veterans and families.", "https://garnerfinancialpartners.com/veterans-u")}
       />
       {/* ═══ HERO ═══ */}
       <section className="relative min-h-[90vh] flex items-center pt-24 pb-16">
@@ -280,9 +280,9 @@ export function VeteransUPage() {
 
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
-              { name: "SGT Mike D.", location: "US Army (Ret.)", text: "I had no idea I was leaving so much money on the table with my VA benefits. Veterans U showed me how to use my VA loan to buy my first investment property.", stars: 5 },
-              { name: "CPO Sarah T.", location: "US Navy (Ret.)", text: "The transition from military to civilian finances was overwhelming until I found Veterans U. The courses are straightforward and actually relevant to veterans.", stars: 5 },
-              { name: "SSG Rodriguez Family", location: "US Marines", text: "We finally have a trust, a will, and a real financial plan for our family. Veterans U made it simple and affordable. This is what we needed.", stars: 5 },
+              { name: "SGT Mike D.", location: "US Army (Ret.)", text: "I had no idea I was leaving so much money on the table with my VA benefits. Veterans U™ showed me how to use my VA loan to buy my first investment property.", stars: 5 },
+              { name: "CPO Sarah T.", location: "US Navy (Ret.)", text: "The transition from military to civilian finances was overwhelming until I found Veterans U™. The courses are straightforward and actually relevant to veterans.", stars: 5 },
+              { name: "SSG Rodriguez Family", location: "US Marines", text: "We finally have a trust, a will, and a real financial plan for our family. Veterans U™ made it simple and affordable. This is what we needed.", stars: 5 },
             ].map(({ name, location, text, stars }, i) => (
               <ScrollReveal key={name} delay={i * 100}>
                 <div className="glass-card rounded-2xl p-8">

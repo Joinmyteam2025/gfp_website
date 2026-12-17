@@ -63,7 +63,7 @@ export function CompetitorComparisonChart() {
                 <div className="text-center">
                   <span className="inline-flex items-center px-4 py-2 rounded-full text-sm font-bold text-white shadow-lg"
                         style={{ background: "#C5963A", boxShadow: "0 4px 14px rgba(197,150,58,0.15)" }}>
-                    NexSuite.co
+                    NexSuite<sup className="text-[0.65em] leading-none">™</sup>.co
                   </span>
                 </div>
               </div>

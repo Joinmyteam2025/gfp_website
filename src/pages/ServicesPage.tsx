@@ -219,7 +219,7 @@ export function ServicesPage() {
     <div className="relative overflow-hidden">
       <SEO
         title="Services | Garner Financial Partners - Fortress Programs & Education Portals"
-        description="Explore Garner Financial Partners services: Family Fortress, Business Fortress, Military Fortress, and specialized U education portals for athletes, veterans, entrepreneurs, and more."
+        description="Explore Garner Financial Partners services: Family Fortress, Business Fortress, Military Fortress, and specialized U™ education portals for athletes, veterans, entrepreneurs, and more."
         keywords={["financial services", "fortress programs", "financial education services", "asset protection services", "wealth building services"]}
         canonicalUrl="https://garnerfinancialpartners.com/services"
         structuredData={webPageSchema("Services", "Fortress Programs and education portals", "https://garnerfinancialpartners.com/services")}

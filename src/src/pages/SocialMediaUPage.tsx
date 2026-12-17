@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: "How many followers do I need?",
-    a: "Zero! Social Media U is designed for creators at every level - from just starting out to established influencers. In fact, the earlier you build your business foundation, the faster you'll grow.",
+    a: "Zero! Social Media U™ is designed for creators at every level - from just starting out to established influencers. In fact, the earlier you build your business foundation, the faster you'll grow.",
   },
   {
     q: "What kind of brand deals are available?",
@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: "Can I use this for any platform?",
-    a: "Absolutely. Whether you're on TikTok, Instagram, YouTube, X, or any other platform, the strategies and tools in Social Media U work across all social media channels.",
+    a: "Absolutely. Whether you're on TikTok, Instagram, YouTube, X, or any other platform, the strategies and tools in Social Media U™ work across all social media channels.",
   },
   {
     q: "What if I want to upgrade later?",
@@ -72,10 +72,10 @@ export function SocialMediaUPage() {
     <div className="relative overflow-hidden">
       <SEO
         title="Social Media U™ | Social Media Marketing & Content Creation Education"
-        description="Master your digital presence. Social Media U teaches content creation, social media marketing, personal branding, and monetization strategies for influencers and creators. Free signup."
+        description="Master your digital presence. Social Media U™ teaches content creation, social media marketing, personal branding, and monetization strategies for influencers and creators. Free signup."
         keywords={["social media education", "content creator courses", "social media marketing education", "influencer marketing education", "personal branding course", "social media monetization", "content creation education", "digital marketing education", "social media growth strategies", "creator economy education"]}
         canonicalUrl="https://garnerfinancialpartners.com/social-media-u"
-        structuredData={courseSchema("Social Media U", "Social media marketing, content creation, and personal branding education.", "https://garnerfinancialpartners.com/social-media-u")}
+        structuredData={courseSchema("Social Media U™", "Social media marketing, content creation, and personal branding education.", "https://garnerfinancialpartners.com/social-media-u")}
       />
       {/* ═══ HERO ═══ */}
       <section className="relative min-h-[90vh] flex items-center pt-24 pb-16">
@@ -281,9 +281,9 @@ export function SocialMediaUPage() {
 
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
-              { name: "Jasmine K.", location: "Content Creator", text: "I went from posting for fun to making $3K/month from brand deals within my first 3 months on Social Media U. The marketplace is a game-changer.", stars: 5 },
+              { name: "Jasmine K.", location: "Content Creator", text: "I went from posting for fun to making $3K/month from brand deals within my first 3 months on Social Media U™. The marketplace is a game-changer.", stars: 5 },
               { name: "Tyler M.", location: "YouTuber", text: "The creator courses taught me more in a week than I learned in 2 years of figuring things out on my own. Wish I found this sooner.", stars: 5 },
-              { name: "Sophia R.", location: "Instagram Influencer", text: "I never thought about protecting my brand legally until Social Media U showed me how vulnerable I was. Now I have a trust and real asset protection.", stars: 5 },
+              { name: "Sophia R.", location: "Instagram Influencer", text: "I never thought about protecting my brand legally until Social Media U™ showed me how vulnerable I was. Now I have a trust and real asset protection.", stars: 5 },
             ].map(({ name, location, text, stars }, i) => (
               <ScrollReveal key={name} delay={i * 100}>
                 <div className="glass-card rounded-2xl p-8">
