@@ -49,12 +49,12 @@ type PortalKey =
   | "home";
 
 const PORTAL_LABELS: Record<PortalKey, string> = {
-  athleteu: "Athlete U",
-  businessu: "Business U",
-  scriptureu: "Christian U",
-  socialmediatu: "Social Media U",
-  veteransu: "Veterans U",
-  wealthu: "Wealth U",
+  athleteu: "Athlete U™",
+  businessu: "Business U™",
+  scriptureu: "Christian U™",
+  socialmediatu: "Social Media U™",
+  veteransu: "Veterans U™",
+  wealthu: "Wealth U™",
   ffp: "Family Fortress",
   bfp: "Business Fortress",
   mfp: "Military Fortress",
@@ -122,7 +122,7 @@ const EVENT_TEMPLATES: EventTemplate[] = [
   },
   {
     type: "purchase_nexcrm",
-    action: "activated NexCRM",
+    action: "activated NexCRM™",
     detail: "AI-powered CRM suite",
     icon: "🧠",
     accentColor: "#8B5CF6",
@@ -130,7 +130,7 @@ const EVENT_TEMPLATES: EventTemplate[] = [
   },
   {
     type: "purchase_nexsuite",
-    action: "purchased NexSuite",
+    action: "purchased NexSuite™",
     detail: "Complete business toolkit",
     icon: "💎",
     accentColor: "#6366F1",
@@ -138,7 +138,7 @@ const EVENT_TEMPLATES: EventTemplate[] = [
   },
   {
     type: "purchase_credit_fortress",
-    action: "enrolled in Credit Fortress",
+    action: "enrolled in Credit Fortress™",
     detail: "Credit monitoring & repair",
     icon: "🛡️",
     accentColor: "#0EA5E9",
@@ -146,7 +146,7 @@ const EVENT_TEMPLATES: EventTemplate[] = [
   },
   {
     type: "purchase_identity_fortress",
-    action: "activated Identity Fortress",
+    action: "activated Identity Fortress™",
     detail: "Identity protection suite",
     icon: "🔒",
     accentColor: "#14B8A6",

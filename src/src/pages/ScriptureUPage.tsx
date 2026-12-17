@@ -72,10 +72,10 @@ export function ScriptureUPage() {
     <div className="relative overflow-hidden">
       <SEO
         title="Scripture U™ | Faith-Based Financial Education & Biblical Wealth Building"
-        description="Faith. Family. Financial Wisdom. Scripture U combines biblical principles with modern financial education to help Christians build wealth and create generational legacies. Free signup."
+        description="Faith. Family. Financial Wisdom. Scripture U™ combines biblical principles with modern financial education to help Christians build wealth and create generational legacies. Free signup."
         keywords={["faith based financial education", "biblical wealth building", "christian financial planning", "biblical money management", "christian financial education", "faith based investing", "biblical stewardship education", "christian wealth building", "faith and finance", "christian financial freedom"]}
         canonicalUrl="https://garnerfinancialpartners.com/scripture-u"
-        structuredData={courseSchema("Scripture U", "Faith-based financial education combining biblical principles with modern wealth building strategies.", "https://garnerfinancialpartners.com/scripture-u")}
+        structuredData={courseSchema("Scripture U™", "Faith-based financial education combining biblical principles with modern wealth building strategies.", "https://garnerfinancialpartners.com/scripture-u")}
       />
       {/* ═══ HERO ═══ */}
       <section className="relative min-h-[90vh] flex items-center pt-24 pb-16">
@@ -282,7 +282,7 @@ export function ScriptureUPage() {
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
               { name: "Rebecca M.", location: "Scottsdale, AZ", text: "My kids are obsessed with the Bible videos. They ask to watch them every night before bed. It's amazing to see them excited about Scripture.", stars: 5 },
-              { name: "Pastor David L.", location: "Phoenix, AZ", text: "We use Christian U in our children's ministry. The coloring books and storybooks make Bible stories come alive for kids of every age.", stars: 5 },
+              { name: "Pastor David L.", location: "Phoenix, AZ", text: "We use Christian U™ in our children's ministry. The coloring books and storybooks make Bible stories come alive for kids of every age.", stars: 5 },
               { name: "The Hernandez Family", location: "Mesa, AZ", text: "Our kids love the Scripture Figures and the videos. And the financial tools helped us finally get our trust and estate plan set up. It's everything in one place.", stars: 5 },
             ].map(({ name, location, text, stars }, i) => (
               <ScrollReveal key={name} delay={i * 100}>

@@ -75,10 +75,10 @@ export function RealEstateUPage() {
     <div className="relative overflow-hidden">
       <SEO
         title="Real Estate U™ | Real Estate Investing & Property Strategy Education"
-        description="Build wealth through real estate. Real Estate U provides comprehensive education on real estate investing, property analysis, rental income strategies, and asset protection. Free signup."
+        description="Build wealth through real estate. Real Estate U™ provides comprehensive education on real estate investing, property analysis, rental income strategies, and asset protection. Free signup."
         keywords={["real estate investing education", "real estate investment courses", "property investment education", "real estate wealth building", "rental property education", "real estate passive income", "real estate tax strategy", "real estate investing for beginners", "investment property education", "real estate portfolio building"]}
         canonicalUrl="https://garnerfinancialpartners.com/realestate-u"
-        structuredData={courseSchema("Real Estate U", "Real estate investing education including property analysis, rental income, and asset protection.", "https://garnerfinancialpartners.com/realestate-u")}
+        structuredData={courseSchema("Real Estate U™", "Real estate investing education including property analysis, rental income, and asset protection.", "https://garnerfinancialpartners.com/realestate-u")}
       />
       {/* ═══ HERO ═══ */}
       <section className="relative min-h-[90vh] flex items-center pt-24 pb-16">
@@ -284,7 +284,7 @@ export function RealEstateUPage() {
 
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
-              { name: "Carlos M.", location: "Wholesaler, TX", text: "Real Estate U taught me how to analyze deals properly. My first wholesale assignment netted $12,000 — and I structured it through an LLC from day one thanks to what I learned here.", stars: 5 },
+              { name: "Carlos M.", location: "Wholesaler, TX", text: "Real Estate U™ taught me how to analyze deals properly. My first wholesale assignment netted $12,000 — and I structured it through an LLC from day one thanks to what I learned here.", stars: 5 },
               { name: "Rachel T.", location: "Rental Investor, GA", text: "I had 4 rental properties all in my personal name. The asset protection lessons showed me how exposed I was. Now everything is in LLCs under a living trust. Peace of mind is priceless.", stars: 5 },
               { name: "Brandon W.", location: "Fix & Flip, AZ", text: "The rehab estimator and deal calculator alone saved me from a bad flip that would have cost me $40K. This platform pays for itself — and it's free.", stars: 5 },
             ].map(({ name, location, text, stars }, i) => (
